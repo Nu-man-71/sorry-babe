@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>मलाई माफ गर, माया</title>
+<meta name="claude:search" content="A sweet apology page in Nepali with a short sorry poem. The reader opens a sealed envelope, reads the note and chooses whether to forgive or take some time.">
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Mukta:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#dfe6ff;--paper:#fffdf8;--ink:#27305c;--rose:#d63d6b;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161a33;--paper:#242a4d;--ink:#eef0ff;--rose:#ff85a8;--on:#2a0b17;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161a33;--paper:#242a4d;--ink:#eef0ff;--rose:#ff85a8;--on:#2a0b17;color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 Mukta,system-ui,sans-serif;display:grid;place-items:center;min-height:90vh}
+main{width:min(90%,480px);margin:32px 0;padding:32px 28px;background:var(--paper);border-radius:6px 6px 24px 24px;border-top:8px solid var(--rose);text-align:center}
+h1,.sign{font-family:Kalam,cursive;line-height:1.1;margin:0 0 16px}
+h1{font-size:3rem}.sign{font-size:2rem;color:var(--rose)}
+button{font:700 1rem Mukta,system-ui,sans-serif;padding:13px 22px;margin:6px;border-radius:99px;border:2px solid var(--rose);background:var(--rose);color:var(--on);cursor:pointer}
+button.alt{background:none;color:var(--ink)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.seal{font-size:5rem;line-height:1;margin:8px 0 16px}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<section id="a">
+  <div class="seal" aria-hidden="true">💌</div>
+  <h1>माया, तिम्रो लागि केही लेखेको छु</h1>
+  <button onclick="show('b')">चिठी खोल</button>
+</section>
+<section id="b" hidden>
+  <h1>मलाई माफ गर</h1>
+  <p>तिमी टाढा हुँदा आज, मन मेरो सुनसान भयो,<br>तिम्रो हाँसो नसुन्दा, दिन पनि विरान भयो।</p>
+  <p>गल्ती मेरै थियो माया, बहाना म गर्दिनँ,<br>तिम्रो मन दुखेको, म हेर्न सक्दिनँ।</p>
+  <p>रिस बाँकी छ भने भन, चुपचाप म सुन्नेछु,<br>समय लागे पनि म, तिम्रो भरोसा जित्नेछु।</p>
+  <p class="sign">के तिमी मलाई माफ गर्छ्यौ?</p>
+  <button onclick="show('c')">हुन्छ, माफ गरेँ</button>
+  <button class="alt" onclick="show('d')">मलाई अलि समय चाहियो</button>
+</section>
+<section id="c" hidden>
+  <div class="seal" aria-hidden="true">🥰</div>
+  <h1>धन्यवाद, मेरी माया</h1>
+  <p>अब एउटा अँगालो र तिम्रो मनपर्ने खाना मेरो तर्फबाट। कहिले भेट्ने, मलाई म्यासेज गर न।</p>
+</section>
+<section id="d" hidden>
+  <div class="seal" aria-hidden="true">🤍</div>
+  <h1>हुन्छ, ठीक छ</h1>
+  <p>जति समय चाहिन्छ, लेऊ। तिमी बोल्न तयार हुँदा म यहीँ हुनेछु।</p>
+  <button class="alt" onclick="show('b')">चिठी फेरि पढ</button>
+</section>
+</main>
+<script>
+function show(id){document.querySelectorAll('section').forEach(s=>s.hidden=s.id!==id)}
+</script>
+</body>
+</html>
